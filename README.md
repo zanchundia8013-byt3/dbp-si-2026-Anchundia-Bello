@@ -1,38 +1,71 @@
-# Sistema de Registro de Usuarios
+# Desarrollo Basado en Plataformas
 
-## Descripción
+## Datos de la asignatura
 
-Aplicación web para el registro y administración de usuarios, desarrollada como práctica de la clase 10 de Desarrollo Basado en Plataformas.
+- **Asignatura:** Desarrollo Basado en Plataformas
+
+
+## Integrantes
+
+| Zamara Zulay Anchundia Menoscal | [Zanchundia8013](https://github.com/zanchundia8013-byt3) |
+| Amira Jordana Bello Choez | [abello6141](https://github.com/abello6141-cloud) |
+
+## Proyectos del repositorio
+
+### 1. Proyecto de Zamara Anchundia
+
+**Carpeta:** `Anchundia/clase10-mi-primer-backend/`
+
+Proyecto de backend desarrollado con Node.js para la práctica de registro de usuarios de la clase 10.
+
+### 2. Proyecto de Amira Bello
+
+**Carpeta:** `Bello/clase10-mi-primer-backend/`
+
+Proyecto de backend desarrollado con Node.js para la práctica de registro de usuarios de la clase 10.
 
 ## Tecnologías utilizadas
 
 - Node.js
+- JavaScript
 - Express
 - SQLite
-- bcryptjs
-- HTML
+- Git y GitHub
 
-## Instalación
+## Instrucciones de instalación y ejecución
 
-1. Instalar Node.js.
-2. Abrir una terminal dentro de la carpeta del proyecto.
-3. Instalar las dependencias:
+Cada proyecto se encuentra en la carpeta correspondiente a su integrante.
 
-	```bash
-	npm install
-	```
+### Proyecto de Zamara
 
-4. Iniciar el servidor:
+1. Ingresar a la carpeta `Anchundia/clase10-mi-primer-backend/`.
+2. Instalar las dependencias:
 
-	```bash
-	node server.js
-	```
+   ```bash
+   npm install
+   ```
 
-5. Abrir en el navegador la dirección local que indique el servidor.
+3. Ejecutar el servidor:
 
-## Estructura
+   ```bash
+   node server.js
+   ```
 
-- `server.js`: servidor y configuración de la aplicación.
-- `public/`: archivos de la interfaz.
-- `package.json`: información y dependencias del proyecto.
-- `usuarios.db`: base de datos de usuarios.
+### Proyecto de Amira
+
+1. Ingresar a la carpeta `Bello/clase10-mi-primer-backend/`.
+2. Instalar las dependencias:
+
+   ```bash
+   npm install
+   ```
+
+3. Ejecutar el servidor:
+
+   ```bash
+   node server.js
+   ```
+
+## Repositorio
+
+Este repositorio contiene los proyectos desarrollados por los integrantes como parte de las prácticas de la asignatura Desarrollo Basado en Plataformas, utilizando Git y GitHub para el control de versiones y el trabajo colaborativo.
